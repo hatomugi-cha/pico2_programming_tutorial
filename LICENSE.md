@@ -1,6 +1,9 @@
+## pico2_programming_tutorial
+
+```
 MIT License
 
-Copyright (c) 2026 hatomugi-cha
+Copyright (C) 2026 hatomugi-cha
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +22,22 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
+
+## lib/FreeRTOS-Kernel
+
+* MIT License
+* https://github.com/FreeRTOS/FreeRTOS-Kernel/blob/main/LICENSE.md
+
+    
+## lib/pico-examples
+
+* Copyright 2020 (c) 2020 Raspberry Pi (Trading) Ltd.
+* https://github.com/raspberrypi/pico-examples/blob/master/LICENSE.TXT
+
+## lib/pico-ssd1306
+
+* MIT License
+* https://github.com/daschr/pico-ssd1306/blob/main/LICENSE
+
+END
